@@ -17,7 +17,7 @@
 
     <section class="grid-item" id="cat-api">
       <h2>🐱 Random Cat</h2>
-      <button onclick="getCatImage()">Get Cat</button>
+      <button id="cat-button">Get Cat</button>
       <div class="output" id="cat-output"></div>
     </section>
 
@@ -39,16 +39,23 @@
       <div class="output" id="movies-output"></div>
     </section>
 
-    <section class="grid-item" id="github-api">
-      <h2>🧑‍💻 GitHub User</h2>
-      <button onclick="getGitHubUser()">Get User</button>
-      <div class="output" id="github-output"></div>
+    <section class="grid-item" id="random-api">
+      <h2>🧑‍💻 Random User</h2>
+      <button onclick="getRandomUser()">Get User</button>
+      <div class="output" id="random-output">
+        <p id="firstName"></p>
+        <p id="lastName"></p>
+        <p id="email"></p>
+      </div>
     </section>
 
     <section class="grid-item" id="joke-api">
       <h2>🤣 Random Joke</h2>
       <button onclick="getJoke()">Get Joke</button>
-      <div class="output" id="joke-output"></div>
+      <div class="output" id="joke-output">
+        <p id="setup"></p>
+        <p id="punchline"></p>
+      </div>
     </section>
 
     <section class="grid-item" id="public-api">
