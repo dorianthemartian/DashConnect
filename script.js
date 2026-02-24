@@ -68,9 +68,9 @@
         const data = await response.json();
         const user = data.results[0];
         
-        firstNameElem.textContent = `${user.name.first}`;
-        lastNameElem.textContent = `${user.name.last}`;
-        emailElem.textContent = `${user.email}`;
+        firstNameElem.textContent = "First Name: " + `${user.name.first}`;
+        lastNameElem.textContent = "Last Name: " + `${user.name.last}`;
+        emailElem.textContent = "E-mail: " + `${user.email}`;
 
         } catch (error) {
             firstNameElem.textContent = "Sorry, couldn't find a user."
