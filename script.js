@@ -54,6 +54,32 @@
 
 // WEATHER INFO
 
+    const fremont = document.getElementById('fremont');
+    const tempC = document.getElementById('temperature');
+ 
+    
+    async function getWeather() {
+        
+        try {
+        // Fetch data from the Weather API
+        const response = await fetch("https://api.open-meteo.com/v1/forecast?latitude=37.5483&longitude=-121.9886&hourly=temperature_2m&timezone=America%2FLos_Angeles");
+        const data = await response.json();
+        const user = data.tempurature_2m[0];
+        
+        fremont.textContent = "Weather for Fremont, CA in Celsius";
+        tempC.textContent = `${user.tempurature_2m[0]}`;
+
+        } catch (error) {
+            tempC.textContent = "Sorry, couldn't find the weather."
+        
+        }
+
+    }
+
+// CURRENCY RATES
+
+
+
 // RANDOM USER (Github Requires Authentication)
 
     const firstNameElem = document.getElementById('firstName');
